@@ -1,0 +1,35 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executable files
+*.exe
+*.out
+*.dll
+
+# Model binary files
+*.bin
+
+# Log files
+log/
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+bin/
+lib/
+
+# Python cache (if any)
+__pycache__/
+*.pyc
+*.pyo
